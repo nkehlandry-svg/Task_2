@@ -1,0 +1,2 @@
+A Git branch is essentially a pointer to a specific snapshot (commit) in a Git repository's history. It allows you to work on different versions of a project simultaneously without affecting the main codebase.
+git clone is a Git command used to create a local copy of a remote Git repository. It downloads the entire project—including all files, commit history, and branches—so you can work on it locally.
